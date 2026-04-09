@@ -1,48 +1,27 @@
-💫 About Me:
-🤖 AI Engineer
-🍔 Full stack developer
-🔭 I'm currently working on interactive AI Systems
-👯 I'm looking to collaborate with anyone looking to improve usability of tech
-# 15+ Projects and worked in 6+ Companies
+# 💫 About Me:
+🤖 Sofware Engineer <br>
+🍔 Full stack developer <br>
+🔭 I'm currently working as **Associate Software Engineer** and building scalable web applications <br>
+👯 I'm looking to collaborate with anyone looking to improve usability of tech <br>
 
-🌐 Checkout my portfolio: https://www.srikanthreddy.dev/
+🌐 Checkout my portfolio:
 
-💻 Languages and Tools
-AI/ML
-AI/ML
+<h3> 💻 Languages and Tools </h3>
 
-Frontend
-Frontend
+##
 
-Backend
-Backend
+<h4> Frontend </h4>
 
-Database
-Database
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,flutter)](https://skillicons.dev)
 
-Design
-Design
+<h4> Backend </h4>
 
-Tools
-Tools
+[![My Skills](https://skillicons.dev/icons?i=java,nodejs,python)](https://skillicons.dev)
 
-🕸️ Other Links
-LinkedIn
+<h4> Database </h4>
 
-🛠️ Complete Tech Stack:
-AssemblyScript C C++ C# CSS3 Dart HTML5 Java JavaScript Kotlin LaTeX Markdown PowerShell Python TypeScript Windows Terminal Cloudflare Netlify Vercel Anaconda Django Express.js FastAPI Flask Flutter Jinja NPM Next JS NodeJS OpenCV React React Router React Hook Form TailwindCSS WordPress Jenkins Nginx Firebase MongoDB MySQL SQLite Adobe Figma Canva Adobe Lightroom Classic Adobe Photoshop Keras Matplotlib NumPy Pandas Plotly PyTorch scikit-learn Scipy TensorFlow Git GitHub Docker Pi-Hole Portfolio Postman Raspberry Pi
+[![My Skills](https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma)](https://skillicons.dev)
 
-📊 GitHub Stats:
+<h4> Tools </h4>
 
-
-
-
-🏆 GitHub Trophies
-
-
-✍️ Random Dev Quote
-
-
-🔝 Top Contributed Repo
-
-
+[![My Skills](https://skillicons.dev/icons?i=vscode,idea,git,github,windows,linux)](https://skillicons.dev)
