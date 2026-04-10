@@ -4,7 +4,7 @@
 🔭 I'm currently working as **Associate Software Engineer** and building scalable web applications <br>
 👯 I'm looking to collaborate with anyone looking to improve usability of tech <br>
 
-🌐 Checkout my portfolio:
+🌐 Checkout my portfolio: [chandrabose.dev](https://chandrabosepallikanti.github.io/chandras-portfolio/)
 
 <h3> 💻 Languages and Tools </h3>
 
